@@ -27,7 +27,7 @@
 - 🤖 &nbsp; Building **ML pipelines**, **NLP systems** & **AI models**
 - 📊 &nbsp; Turning messy data into **clear decisions**
 - 🌍 &nbsp; Based in **Paris, France** · Originally from India 🇮🇳
-- 🚀 &nbsp; Open to **R&D & Data Science** roles from **July 2026**
+- 🚀 &nbsp; Open to **Internship for Data And AI Engineer** roles from **January 2027**
 - 💬 &nbsp; Ask me about **ML, Python, NLP, Computer Vision**
 - ⚡ &nbsp; Fun fact: I built an AI that detects wildlife from thermal cameras!
 
