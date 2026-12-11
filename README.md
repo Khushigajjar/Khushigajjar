@@ -10,7 +10,7 @@
 
 📍 Paris, France &nbsp;·&nbsp; 🚀 Available from February 2027
 
-[![Open to Data & AI Engineering Internships — February 2027](https://img.shields.io/badge/OPEN%20TO%20INTERNSHIPS-JAN%202027-16A34A?style=for-the-badge)]
+![Open to Data & AI Engineering Internships — February 2027](https://img.shields.io/badge/OPEN%20TO%20INTERNSHIPS-JAN%202027-16A34A?style=for-the-badge)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-6366F1?style=for-the-badge&logo=githubpages&logoColor=white)]([https://khushigajjar.github.io/](https://khushigajjar.vercel.app/))
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khushigajjar18/)
 
