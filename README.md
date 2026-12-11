@@ -1,138 +1,98 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Khushi%20Gajjar&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Data%20Intelligence%20%7C%20AI%20%7C%20Machine%20Learning&descAlignY=58&descSize=18&animation=twinkling" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=12,20,24&amp;height=115&amp;section=header" width="100%" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=MSc+Data+Intelligence+%40+ISEP+Paris+%F0%9F%87%AB%F0%9F%87%B7;Machine+Learning+%26+NLP+Engineer;Building+AI+that+actually+works+%F0%9F%A4%96;Open+to+R%26D+roles+from+July+2026+%F0%9F%9A%80" alt="Typing SVG" />
+# Hi, I'm Khushi Gajjar 👋
 
-<br/>
+### Data & AI Engineer | MSc Data Intelligence, ISEP Paris
 
-*"Data is the new oil — but insight is the refinery."*
+**I build AI systems that retrieve evidence, make useful predictions, and show how well they work.**
 
-<br/>
+📍 Paris, France &nbsp;·&nbsp; 🚀 Available from February 2027
 
-[![Portfolio](https://img.shields.io/badge/🌐%20Portfolio-khushigajjar.github.io-6366f1?style=for-the-badge)](https://Khushigajjar.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/khushigajjar18)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khushigajjar@email.com)
-![Profile Views](https://komarev.com/ghpvc/?username=Khushigajjar&color=6366f1&style=for-the-badge&label=Profile+Views)
+[![Open to Data & AI Engineering Internships — February 2027](https://img.shields.io/badge/OPEN%20TO%20INTERNSHIPS-JAN%202027-16A34A?style=for-the-badge)](https://www.linkedin.com/in/khushigajjar18/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-6366F1?style=for-the-badge&logo=githubpages&logoColor=white)](https://khushigajjar.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khushigajjar18/)
 
-</div>
+**Agentic AI & RAG · Applied Machine Learning · MLOps & Data Engineering**
 
----
-
-## 👩‍💻 About Me
-
-<img align="right" width="280" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" />
-
-- 🎓 &nbsp; **MSc Data Intelligence** @ ISEP Paris 🇫🇷
-- 🤖 &nbsp; Building **ML pipelines**, **NLP systems** & **AI models**
-- 📊 &nbsp; Turning messy data into **clear decisions**
-- 🌍 &nbsp; Based in **Paris, France** · Originally from India 🇮🇳
-- 🚀 &nbsp; Open to **Internship for Data And AI Engineer** roles from **January 2027**
-- 💬 &nbsp; Ask me about **ML, Python, NLP, Computer Vision**
-- ⚡ &nbsp; Fun fact: I built an AI that detects wildlife from thermal cameras!
-
-<br clear="right"/>
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### ML & AI
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
-### Data & Visualization
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-### NLP
-![NLTK](https://img.shields.io/badge/NLTK-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SpaCy](https://img.shields.io/badge/SpaCy-09A3D5?style=for-the-badge&logo=spacy&logoColor=white)
-
-### Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+[**13 passing integration tests**](https://github.com/Khushigajjar/support-ticket-triage#results) in an agentic workflow &nbsp;·&nbsp; [**0.953 nDCG@5**](https://github.com/Khushigajjar/ai_screening#model-comparison) in a retrieval benchmark
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## ✨ Featured work
+
+From experimentation to working applications: these projects explore retrieval, human-reviewed AI workflows, forecasting, evaluation, and monitored data pipelines.
+
+### 01 · [NexaTel — Agentic Telecom Customer Operations](https://github.com/Khushigajjar/support-ticket-triage)
+
+An AI-assisted support workflow for a simulated telecom provider. It classifies tickets and call transcripts, investigates cases using tools and policy evidence, and routes proposed actions through human review.
+
+- **Engineering:** LangGraph · FastAPI · Qdrant · Redis/RQ · Docker
+- **Evaluation:** 13 Docker integration tests passed; all 7 synthetic smoke scenarios matched expected investigations.
+
+[<img src="https://github.com/Khushigajjar/support-ticket-triage/blob/main/docs/screenshots/outage-review.png?raw=true" width="77%" alt="NexaTel reviewer workspace showing an investigation and pending action approval" />](https://github.com/Khushigajjar/support-ticket-triage#live-demo)
+
+[Explore project →](https://github.com/Khushigajjar/support-ticket-triage)
+
+### 02 · [Resume Ranking Lab — Hybrid Information Retrieval](https://github.com/Khushigajjar/ai_screening)
+
+A document ranking and evidence-review app combining lexical and semantic search, optional reranking, and page-level excerpts for human verification.
+
+- **Engineering:** BM25 · Sentence Transformers · FAISS · Cross-Encoder · Streamlit
+- **Evaluation:** Best mean **nDCG@5 of 0.953** across 8 job profiles, 20 PDFs, and 160 document–job judgments in the project benchmark.
+
+[Explore project →](https://github.com/Khushigajjar/ai_screening)
+
+### 03 · [Retail Demand Forecasting & Inventory RL](https://github.com/Khushigajjar/demand-forecasting-drift-and-monitoring)
+
+A forecasting and monitoring pipeline with a Q-learning inventory simulator, API endpoints, and an interactive dashboard for comparing reorder policies.
+
+- **Engineering:** LightGBM · Q-Learning · FastAPI · Streamlit · Drift Monitoring
+- **Evaluation:** 18 fewer stockout SKU-weeks than the baseline, at 0.87% higher simulated cost, over a held-out 12-week replay covering 72 SKUs.
+
+[Explore project →](https://github.com/Khushigajjar/demand-forecasting-drift-and-monitoring)
+
+## 🔬 More projects
+
+| Project | What it demonstrates |
+| :--- | :--- |
+| [**HERMES — French FALC Assistant**](https://github.com/Khushigajjar/hermes_falc) | Local LLM and retrieval-assisted French text simplification, with source-meaning checks and human review. **Ollama · spaCy · ChromaDB · Streamlit** |
+| [**Bilingual Municipal Services Assistant**](https://github.com/Khushigajjar/scrapping) | French/English document Q&A using text retrieval, OCR and vision, with source-page evidence and a diagnostic benchmark. **RAG · ChromaDB · Tesseract · Flask** |
+| [**Carbon-Aware Scheduling for AI Workloads**](https://github.com/Khushigajjar/Carbon-Aware-Scheduling-for-AI-Workloads) | Deadline-aware batch scheduling with electricity carbon forecasts, Airflow orchestration, and operational dashboards. A two-job synthetic scenario projected a **60% emissions reduction**. **Airflow · PySpark · Elasticsearch · Kibana** |
+
+## 🛠️ Technical toolkit
 
 <div align="center">
 
-[![Expense Tracker](https://github-readme-stats.vercel.app/api/pin/?username=Khushigajjar&repo=Expense-Tracker&theme=tokyonight&hide_border=true)](https://github.com/Khushigajjar/Expense-Tracker)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
 
 </div>
 
-<br/>
+| Area | Technologies and methods |
+| :--- | :--- |
+| **Generative AI & NLP** | LangGraph, RAG, Ollama, Hugging Face, Sentence Transformers, spaCy, BM25, FAISS, Qdrant, ChromaDB |
+| **Machine Learning** | scikit-learn, LightGBM, TensorFlow, PyTorch, forecasting, classification, Q-learning, OpenCV |
+| **Data Engineering & MLOps** | Python, SQL, Pandas, NumPy, PySpark, Airflow, MLflow, DVC, Elasticsearch, Git |
+| **Applications & Deployment** | FastAPI, Flask, Streamlit, Docker, Redis, PostgreSQL, monitoring and model evaluation |
 
-| 🏆 Project | 📝 Description | 🔧 Stack | 📈 Result |
-|:---|:---|:---|:---:|
-| 🌾 **Crop Disease Detection** | Dual ML system for plant disease & crop recommendation | TensorFlow · XGBoost · OpenCV | **95%+ acc** |
-| 💬 **Sentiment Analysis** | NLP pipeline on 10K+ Amazon reviews | LSTM · NLTK · SpaCy | **F1: 0.88** |
-| 🦅 **AeroGuard AI** | Real-time wildlife surveillance via thermal imaging | Computer Vision · Python | **92% mAP** |
-| 🏏 **Cricket Predictor** | Ensemble ML model for live score prediction | Scikit-learn · Pandas | **89% acc** |
-| 💸 **Expense Tracker** | Full-featured desktop finance app | Java · JavaFX · MySQL | [→ Repo](https://github.com/Khushigajjar/Expense-Tracker) |
+## 📬 Let's connect
 
----
+I'm seeking a **Data & AI Engineering internship starting February 2027**, with particular interest in applied AI, intelligent document processing, machine learning, and data engineering.
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Khushigajjar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Khushigajjar&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-
-
----
-
-
-## 💡 Dev Quote of the Day
+[**Portfolio**](https://khushigajjar.github.io/) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/khushigajjar18/) &nbsp;·&nbsp; [**All repositories**](https://github.com/Khushigajjar?tab=repositories)
 
 <div align="center">
 
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-</div>
-
----
-
-<div align="center">
-
-### 📬 Open to Opportunities 
-
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-6366f1?style=for-the-badge)](https://khushigajjar.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/khushigajjar18)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khushigajjar@email.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=gradient&amp;customColorList=12,20,24&amp;height=65&amp;section=footer" width="100%" alt="" />
 
 </div>
